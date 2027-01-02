@@ -1,0 +1,15 @@
+{
+ "gerado_em": "2027-01-02T16:44:26.095557+00:00",
+ "setups": [
+  {
+   "nome": "Japão, com parada na China ou Coreia",
+   "origem": "SAO",
+   "destino": "JP",
+   "gatilho": {
+    "teto_brl": 7500,
+    "pct_abaixo_mediana": 15
+   },
+   "ofertas": []
+  }
+ ]
+}
